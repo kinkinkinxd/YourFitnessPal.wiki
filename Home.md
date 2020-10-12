@@ -5,4 +5,6 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Requirements](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Requirements)
 
+[Iteration 1 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-1-Plan)
+
 
