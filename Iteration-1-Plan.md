@@ -1,7 +1,7 @@
 **Goal:** Have a starter django website with database and all the models setup and working correctly.
 ## Features
 Starter django website with database and models.
-## Acceptance Criteria
+## Evaluation Criteria
 1. Website have all the starter files that django give.
 2. Database is ready to be use.
 3. All the models are ready to be use.
