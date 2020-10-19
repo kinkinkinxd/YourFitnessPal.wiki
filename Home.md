@@ -9,3 +9,5 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Iteration 2 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-2-Plan)
 
+[Iteration 3 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-3-Plan)
+
