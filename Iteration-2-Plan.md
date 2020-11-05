@@ -12,4 +12,5 @@
 2. User model is in the database.
 
 ## Retrospective and TA Suggestions
-to be added.
+1. Don't use long standing branches.
+2. No tests.
