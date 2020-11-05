@@ -12,4 +12,5 @@
 3. Food's calories is in the database.
 4. Logged in user can access food's calories page.
 ## Retrospective and TA Suggestions
-to be added.
+1. Don't use long standing branches.
+2. No tests
