@@ -7,4 +7,6 @@
 | Explain your code clearly     |      Comments      |
 | Apply code linters            |      Formatting    |
 | Avoid duplication of code     |      Formatting    |
-|       |                    |
+| Refactor                      |      Refactor      |
+| Use "try" and "Except"        |      Exception     |
+| Manage permission properly    |   Authorization    |
