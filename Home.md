@@ -7,6 +7,8 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Procedure](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Procedure)
 
+[Checklist](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Checklist)
+
 [Iteration 1 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-1-Plan)
 
 [Iteration 2 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-2-Plan)
