@@ -13,3 +13,5 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Iteration 4 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-4-Plan)
 
+[Procedure](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Procedure)
+
