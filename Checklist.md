@@ -7,6 +7,8 @@
 | Explain your code clearly     |      Comments      |
 | Apply code linters            |      Formatting    |
 | Avoid duplication of code     |      Formatting    |
-| Refactor                      |      Refactor      |
+| Readable code                 |      Refactor      |
+| Extract method                |      Refactor      |
+| No nested if else and multiple if else           |      Refactor      |
 | Use "try" and "Except"        |      Exception     |
 | Manage permission properly    |   Authorization    |
