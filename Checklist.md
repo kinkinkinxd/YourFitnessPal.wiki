@@ -1,14 +1,29 @@
 # Checklist for YourFitnessPal project
 
-- [ ] Good intention variable name  |  Naming convention |
-| Use correct naming case style |  Naming convention |
-| Function only do one thing    |      Function      |
-| URL should me path correctly  |        URL         |
-| Explain your code clearly     |      Comments      |
-| Apply code linters            |      Formatting    |
-| Avoid duplication of code     |      Formatting    |
-| Readable code                 |      Refactor      |
-| Extract method                |      Refactor      |
-| No nested if else and multiple if else           |      Refactor      |
-| Use "try" and "Except"        |      Exception     |
-| Manage permission properly    |   Authorization    |
+## Naming convention
+- [ ] Good intention variable name.
+- [ ] Use correct naming case style.
+
+## Function
+- [ ] Function only do one thing.
+
+## URLS
+- [ ] URL should have correct path.
+
+## Comments
+- [ ] Explain your code clearly.
+
+## Code Formatting
+- [ ] Apply code linters.
+- [ ] Avoid duplication of code.
+
+## Refactor
+- [ ] Readable code.
+- [ ] Extract method.
+- [ ] No nested if else and multiple if else conditions.
+
+## Exceptions
+- [ ] Use "try" and "Except".
+
+## Authorization
+- [ ] Manage permission properly.
