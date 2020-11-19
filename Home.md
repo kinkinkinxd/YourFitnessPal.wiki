@@ -19,5 +19,6 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Iteration 5 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-5-Plan)
 
+[Iteration 6 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-6-Plan)
 
 
