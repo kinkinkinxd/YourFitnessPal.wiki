@@ -1,6 +1,8 @@
 # Welcome to YourFitnessPal wiki!
 These hyperlinks contain all detail about YourFitnessPal Application.
 
+[Proposal](https://docs.google.com/document/d/103sP6B84mmsiP9LcnWPWQLlRL0_AgpyCuvy5IObfgcI/edit?ts=5f68c719#)
+
 [Vision Statements](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Vision-Statement)
 
 [Requirements](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Requirements)
