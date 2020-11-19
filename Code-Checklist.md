@@ -1,4 +1,4 @@
-# Checklist for YourFitnessPal project
+# Code Checklist for YourFitnessPal project
 
 ## Naming convention
 - [ ] Good intention variable name.
