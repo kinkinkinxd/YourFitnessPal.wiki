@@ -9,7 +9,7 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Installation Instruction](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Installation-Instruction)
 
-[Code Review Procedure](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Procedure)
+[Code Review Procedure](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Code-Review-Procedure)
 
 [Code Checklist](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Checklist)
 
