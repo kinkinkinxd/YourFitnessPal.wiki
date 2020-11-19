@@ -11,7 +11,7 @@ These hyperlinks contain all detail about YourFitnessPal Application.
 
 [Code Review Procedure](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Code-Review-Procedure)
 
-[Code Checklist](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Checklist)
+[Code Checklist](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Code-Checklist)
 
 [Iteration 1 Plan](https://github.com/kinkinkinxd/YourFitnessPal/wiki/Iteration-1-Plan)
 
