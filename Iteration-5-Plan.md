@@ -6,8 +6,6 @@
 ## Evaluation Criteria
 1. Website have a working user page.
 2. User can edit their profile.
-3. Docstring added.
-4. Only authorized users can access some website.
 5. Website pass all test.
 4. Website ran with no error.
 ## Retrospective and TA Suggestions
