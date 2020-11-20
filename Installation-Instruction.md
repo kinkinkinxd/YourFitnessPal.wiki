@@ -23,7 +23,7 @@ virtualenv env
 ```
 virtualenv venv
 ```
-4. Activate virtualenc
+4. Activate virtualenv
 
 go to env directory and then activate it
 
