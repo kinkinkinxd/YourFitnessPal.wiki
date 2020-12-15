@@ -8,4 +8,4 @@
 2. User can add their eaten food to their profile.
 3. Website ran with no error.
 ## Retrospective and TA Suggestions
-to be added.
+1. Don't resolve merge conflicts by merging needlessly from the mainline into the topic branch.
