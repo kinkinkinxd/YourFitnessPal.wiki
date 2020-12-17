@@ -1,7 +1,8 @@
-**Goal:** A fully functional website.
+**Goal:** A fully functional website with delete button.
 ## Features
-1. Website have all main functions.
-2. Website have CSS that make it beautiful and nice.
+1. Website have delete button for removing added food and added exercise.
+2. Website have all main functions.
+3. Website have CSS that make it beautiful and nice.
 ## Evaluation Criteria
 1. All pages functional
 2. Added decoration.
